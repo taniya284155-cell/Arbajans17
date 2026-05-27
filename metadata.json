@@ -1,0 +1,6 @@
+{
+  "name": "Majhriya BSEB",
+  "description": "Bihar Board Class 10 & 12 Educational Hub, MCQ Quiz Simulator, Admin Publisher, and Flutter APK Code Builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

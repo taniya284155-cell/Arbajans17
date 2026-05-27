@@ -1,0 +1,54 @@
+{
+  "entities": {
+    "QuizScore": {
+      "title": "Quiz Score",
+      "description": "Represents a student's score in an MCQ quiz.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "The unique score record ID"
+        },
+        "studentName": {
+          "type": "string",
+          "description": "Human readable name of the student"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Entered phone number used for login verification"
+        },
+        "score": {
+          "type": "integer",
+          "description": "Count of correct answers"
+        },
+        "totalQuestions": {
+          "type": "integer",
+          "description": "Total count of questions in the quiz segment"
+        },
+        "timeSpentStr": {
+          "type": "string",
+          "description": "Formatted time elapsed string e.g. 24s"
+        },
+        "secondsSpent": {
+          "type": "integer",
+          "description": "Time elapsed in seconds for precise sorting"
+        },
+        "subject": {
+          "type": "string",
+          "description": "The subject name of the quiz"
+        },
+        "dateStr": {
+          "type": "string",
+          "description": "Date format string when score was recorded"
+        }
+      },
+      "required": ["id", "studentName", "phone", "score", "totalQuestions", "timeSpentStr", "secondsSpent", "subject", "dateStr"]
+    }
+  },
+  "firestore": {
+    "/leaderboard/{scoreId}": {
+      "schema": "QuizScore",
+      "description": "Store individual student results for Bihar board students standings"
+    }
+  }
+}
